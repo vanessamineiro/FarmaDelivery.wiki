@@ -1,6 +1,11 @@
-# EU COMO
+# FRENTE:
+
+## EU COMO
 cidadão
-# QUERO PODER
+## QUERO PODER
 solicitar para que o medicamento seja entregue em casa
-# PARA
+## PARA
 que eu não precise me deslocar até a unidade de saúde quando estiver debilitado.
+
+# VERSO:
+Registrar pedido, e atualizar estoque.
