@@ -1,0 +1,3 @@
+Como padrão de arquitetura de software será utilizada a arquitetura MVC, model-view-controller, o qual divide o projeto em camadas as quais executam somente o lhe são definidos. Model é responsável pela manipulação dos dados, View é responsável pela interface com usuário e Controller faz a interação entre ambos.
+Com a utilização dessa arquitetura garante-se a facilidade na modificação de código, facilidade do reaproveitamento de código, mantem-se o código limpo, e facilita o trabalho em equipe. 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/ModelViewControllerDiagram2.svg/1200px-ModelViewControllerDiagram2.svg.png)
